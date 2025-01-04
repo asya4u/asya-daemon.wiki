@@ -16,14 +16,14 @@
 | **logging**   | `stdout`           | `LOGGING_STDOUT`     | true                      | Флаг, указывающий, нужно ли выводить логи в стандартный вывод (консоль). |
 | **ai**        | `prompts_path`     | `AI_PROMPTS_PATH`    | "./ai-prompts.yaml"       | Путь к файлу с промптами для AI. |
 | **ai**        | `groq_token`       | `AI_GROQ_TOKEN`      | "NOT"                     | Токен для доступа к API Groq (система распознавания команд и генерации ответов). |
-<!-- | **ai**        | `recognize_method` | `AI_RECOGNIZE_METHOD`| `Groq`                    | Метод распознавания пользовательского ввода. Возможные значения: `Groq`, `AltaS`, `None`. | -->
-<!-- | **ai**        | `alta_s_addr`      | `AI_ALTA_S_ADDR`     | -                         | Адрес, на котором размещена модель AltaS. | -->
-<!-- | **ai**        | `autolaunch_alta_s`| `AI_AUTOLAUNCH_ALTAS`| false                     | Флаг, указывающий, нужно ли автоматически запускать модель AltaS. | -->
-<!-- | **ai**        | `alta_s_path`      | `AI_ALTA_S_PATH`     | -                         | Путь к файлу модели AltaS для автоматического запуска. | -->
 | **plugins**   | `plugins_folder`   | `PLUGINS_FOLDER`     | "plugins"                 | Папка, содержащая плагины. |
 | **plugins**   | `config`           | `PLUGINS_CONFIG`     | -                         | Конфигурация плагинов, представленных в виде словаря. |
 | **open_apps** | `terminal`         | `OPEN_APPS_TERMINAL` | -                         | Путь к терминалу, который нужно открыть. |
 | **open_apps** | `browser`          | `OPEN_APPS_BROWSER`  | -                         | Путь к браузеру, который нужно открыть. |
+<!-- | **ai**        | `recognize_method` | `AI_RECOGNIZE_METHOD`| `Groq`                    | Метод распознавания пользовательского ввода. Возможные значения: `Groq`, `AltaS`, `None`. | -->
+<!-- | **ai**        | `alta_s_addr`      | `AI_ALTA_S_ADDR`     | -                         | Адрес, на котором размещена модель AltaS. | -->
+<!-- | **ai**        | `autolaunch_alta_s`| `AI_AUTOLAUNCH_ALTAS`| false                     | Флаг, указывающий, нужно ли автоматически запускать модель AltaS. | -->
+<!-- | **ai**        | `alta_s_path`      | `AI_ALTA_S_PATH`     | -                         | Путь к файлу модели AltaS для автоматического запуска. | -->
 
 ## Примечания к параметрам
 

@@ -16,14 +16,14 @@ Currently, the following configuration parameters are available in Asya:
 | **logging**   | `stdout`           | `LOGGING_STDOUT`     | true                    | A flag indicating whether to output logs to standard output (console). |
 | **ai**        | `prompts_path`     | `AI_PROMPTS_PATH`    | "./ai-prompts.yaml"     | The path to the file containing prompts for AI. |
 | **ai**        | `groq_token`       | `AI_GROQ_TOKEN`      | "NOT"                   | The token for accessing the Groq API (the system for recognizing commands and generating responses). |
-<!-- | **ai**        | `recognize_method` | `AI_RECOGNIZE_METHOD`| `Groq`                  | The method for recognizing user input. Possible values: `Groq`, `AltaS`, `None`. |
-| **ai**        | `alta_s_addr`      | `AI_ALTA_S_ADDR`     | -                       | The address where the AltaS model is hosted. |
-| **ai**        | `autolaunch_alta_s`| `AI_AUTOLAUNCH_ALTAS`| false                   | A flag indicating whether to automatically launch the AltaS model. |
-| **ai**        | `alta_s_path`      | `AI_ALTA_S_PATH`     | -                       | The path to the AltaS model file for automatic launch. | -->
 | **plugins**   | `plugins_folder`   | `PLUGINS_FOLDER`     | "plugins"               | The folder containing the plugins. |
 | **plugins**   | `config`           | `PLUGINS_CONFIG`     | -                       | The configuration of plugins, represented as a dictionary. |
 | **open_apps** | `terminal`         | `OPEN_APPS_TERMINAL` | -                       | The path to the terminal that should be opened. |
 | **open_apps** | `browser`          | `OPEN_APPS_BROWSER`  | -                       | The path to the browser that should be opened. |
+<!-- | **ai**        | `recognize_method` | `AI_RECOGNIZE_METHOD`| `Groq`                  | The method for recognizing user input. Possible values: `Groq`, `AltaS`, `None`. |
+| **ai**        | `alta_s_addr`      | `AI_ALTA_S_ADDR`     | -                       | The address where the AltaS model is hosted. |
+| **ai**        | `autolaunch_alta_s`| `AI_AUTOLAUNCH_ALTAS`| false                   | A flag indicating whether to automatically launch the AltaS model. |
+| **ai**        | `alta_s_path`      | `AI_ALTA_S_PATH`     | -                       | The path to the AltaS model file for automatic launch. | -->
 
 ## Parameter Notes
 
