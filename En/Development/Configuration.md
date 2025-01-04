@@ -1,6 +1,6 @@
 # Asya Configuration Documentation
 
-In Asya, there are two ways to configure parameters: **environment variables** and the **configuration file** `config.lua`. All parameters have default values that are described in the configuration file, but these default values are also hardcoded in the configuration code. Therefore, if you miss any parameter, Asya will issue a warning but will continue working with the default parameters.
+In Asya, there are two ways to configure parameters: **environment variables** and the **configuration file** `AskaConfig.toml`. All parameters have default values that are described in the configuration file, but these default values are also hardcoded in the configuration code. Therefore, if you miss any parameter, Asya will issue a warning but will continue working with the default parameters.
 
 Currently, the following configuration parameters are available in Asya:
 
