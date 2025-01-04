@@ -66,7 +66,6 @@ Currently, the following configuration parameters are available in Asya:
 config = {
     net = {
         http_port = 8080,
-        proxy_addr = "proxy.example.com",
     },
     logging = {
         place = true,
@@ -78,10 +77,6 @@ config = {
     ai = {
         prompts_path = "./ai/prompts.yaml",
         groq_token = "your_token_here",
-        recognize_method = "Groq",
-        alta_s_addr = "http://alta_s_model.local",
-        autolaunch_alta_s = true,
-        alta_s_path = "./models/alta_s",
     },
     plugins = {
         plugins_folder = "./custom_plugins",
